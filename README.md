@@ -197,7 +197,8 @@ Hotel records include information such as:
 
 ## 🎥 Project Demo
 
-**Demo Video:** Add your demo video link here.
+**Demo Video:** 
+(https://drive.google.com/file/d/1DDfZc5Ag1tKVznXDqs-O7jeK2EN0JggR/view?usp=sharing)
 
 ## 👩‍💻 Developer
 
